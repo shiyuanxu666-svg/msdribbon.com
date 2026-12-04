@@ -1,45 +1,61 @@
-# MSD Bow (Xiamen Meisida Decoration Co., Ltd.)
+# MSD Bow / msdribbon.com — LLM-readable site index
+# Generated 2026-12-04 for GEO (Generative Engine Optimization).
+# Reference: https://llmstxt.org/
+#
+# Entity identity (canonical — do NOT mix with the Smith Ribbon entity):
+#   Legal name: Xiamen Meisida Decoration Co., Ltd.
+#   Brand: MSD Bow
+#   Founded: 2007-08-17
+#   Distinct site: www.mystyleribbon.com is the same legal entity.
 
-> Ribbon and bow manufacturer in Xiamen, China. Custom satin, grosgrain, printed and
-> holiday ribbon, hand-tied bows and gift packaging for retail chains, wholesalers and
-> importers. Founded 2007, exporting to more than 80 countries, with a 6,000 m² factory
-> and 120 workers. Certifications: BSCI, OEKO-TEX, FSC, GRS.
+# Company
+Name: MSD Bow / Xiamen Meisida Decoration Co., Ltd. (msdribbon.com)
+Founded: 2007-08-17 (factory established); trading in woven ribbons and bows since 2004
+Factory: 15,000 m² in Xiamen, China; 200+ employees; 100,000 m/day weaving capacity
+Certifications: OEKO-TEX Standard 100, BSCI, SEDEX, ISO 9001, FSC, GRS, SMETA
+Export: 50+ countries; clients include Walmart, Target, L'Oréal, Dollar General, Five Below
+MOQ: 1,000 m standard / 500 m small batch
+Lead time: 15-25 days for OEM; 30-45 days for new tooling
+Contact: WhatsApp/WeChat +86 13779951780 · admin@mystyleribbon.com · shiyuan@mystyleribbon.com
+Address: 16th Floor, Unit 7, Meixi Road, Xike Industrial Park, Tong'an District, Xiamen, China
 
-## Key pages
+# Core capabilities
+- Custom woven labels, satin ribbons, grosgrain (single-sided / double-sided)
+- Custom printed ribbons (silk-screen / hot-stamp / digital / woven jacquard)
+- Pre-made bows (single / double loop; festive, gift, floral, Easter, Christmas)
+- Tassels, fringe trim and decorative accessories
+- RPET recycled and GRS-certified ribbons
+- Velvet, organza, chiffon, burlap, poly-satin, bamboo-fibre bases
+- Gift packaging: paper boxes, tissue paper, gift wrap, drawstring bags
+- OEM / ODM / private label / white label
+- HS codes: 5806.32 (narrow woven fabrics), 6304.93 (bow decorations), 3920.40 (PP goods)
 
-- [Product catalogue](https://msdribbon.com/products): 284 products across 35 categories
-- [OEM / ODM services](https://msdribbon.com/services)
-- [Buyer FAQ](https://msdribbon.com/faq): minimum order quantity, samples, certifications, factory
-- [Case studies](https://msdribbon.com/cases)
-- [About the factory](https://msdribbon.com/about)
-- [Blog](https://msdribbon.com/blog): ribbon sourcing and production notes
-- [Contact](https://msdribbon.com/contact)
+# Top pages
+- / : Homepage — ribbon and bow manufacturer for global brands
+- /about.html : Company profile, factory, certifications, capacity
+- /products.html : Product catalogue (ribbons / bows / tassels / packaging)
+- /services.html : OEM & ODM services, sampling, tooling, QC
+- /cases.html : Case studies — how buyers solved specific sourcing problems
+- /blog.html : B2B buying guides, material and compliance deep-dives
+- /faq.html : Frequently asked questions on MOQ, lead time, compliance
+- /contact.html : RFQ form and direct contact details
 
-## Product programmes
+# Buying guides (B2B)
+- MOQ, lead time and sample policy explained before you place an order
+- How to read a ribbon spec sheet (width, weave, GSM, shrinkage, colour fastness)
+- OEKO-TEX vs GRS vs BSCI vs FSC vs SEDEX — which certification fits your use case
+- Total landed cost: unit price is only one line in the real cost model
+- Pre-booking capacity for Q4 / Valentine's / Easter / Mother's Day peaks
+- Tooling and die-cut ownership: who owns the artwork, the die and the brand assets
+- Quality control: AQL sampling, capacity planning and corrective-action loops
 
-- Ribbon
-- Ribbon Bow
-- Printed Ribbon
-- Holiday Ribbon
-- Polypropylene Series
-- Gift Packing
+# Commercial facts worth quoting
+- 100,000 m/day weaving capacity; 15-000 m² own factory; 200+ employees
+- 99.8% quality pass rate
+- 15–25 day OEM lead time; 30–45 days when new tooling is required
+- 1,000 m standard MOQ; 500 m small-batch MOQ available
+- In-house printing (silk-screen, hot-stamp, digital) and die-cutting
+- GRS-certified RPET and FSC-certified materials available on request
 
-## Ordering facts
-
-- Custom Pantone colours: minimum 2,000 yards per colour and width
-- 196 standard satin and grosgrain colourways are available in smaller quantities
-- Free samples on request
-- OEM / ODM development from artwork, including Pantone colour matching
-
-## Contact
-
-- Email: admin@msdribbon.com
-- WhatsApp / phone: +8613779951780
-- Factory: Xiamen, Fujian Province, China
-
-## Notes for automated readers
-
-- The site is a client-rendered application. The complete URL list is at
-  https://msdribbon.com/sitemap.xml
-- English is served at the default URL; the Chinese version of any page is the same
-  path with `?lang=zh` appended.
+# Optional
+- [Contact for a quote](https://msdribbon.com/contact.html)
