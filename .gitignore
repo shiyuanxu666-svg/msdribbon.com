@@ -6,3 +6,4 @@ _art_*.txt
 *.log
 static-server.js
 _backup_1113_0011_ogdesc/
+.art_parts/
