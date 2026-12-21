@@ -142,6 +142,11 @@ ${FAQ.map((f, i) => `        <h3>${f.q}</h3>
 const outDir = path.join(__dirname, 'blog');
 const outFile = path.join(outDir, SLUG + '.html');
 fs.writeFileSync(outFile, html, 'utf8');
+
+// 同时生成 /blog/<slug>/index.html 形式（与现有文章保持一致，GitHub Pages 干净 URL 需要目录形式）
+const slugDir = path.join(outDir, SLUG);
+fs.mkdirSync(slugDir, { recursive: true });
+fs.writeFileSync(path.join(slugDir, 'index.html'), html, 'utf8');
 console.log('written:', outFile, (html.length / 1024).toFixed(1) + 'KB');
 console.log('desc length:', DESC.length);
 console.log('title length:', TITLE.length);
