@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-20T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Design and Decoration Options Guide for OEM Buyers';
+const TITLE = 'Custom Ribbon Design and Decoration Options Guide for OEM';
 const OG_TITLE = 'Custom Ribbon Design and Decoration Options: A Guide for OEM Buyers';
 const DESC = 'Custom ribbon design and decoration options guide for OEM buyers: materials, print and foil methods, bow construction, edge finishing and prototyping stages.';
 

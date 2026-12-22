@@ -8,7 +8,7 @@ const SLUG = 'custom-ribbon-food-beverage-packaging-oem-sourcing-guide';
 const DATE = '2026-12-19';
 const DATE_PRETTY = '19 December 2026';
 
-const TITLE = 'Custom Ribbon Manufacturer for Food and Beverage Packaging: OEM Sourcing Guide';
+const TITLE = 'Custom Ribbon Manufacturer for Food and Beverage Packaging';
 const TITLE_FULL = 'Custom Ribbon Manufacturer for Food and Beverage Packaging: An OEM Sourcing Guide for Confectionery Brands, Bakeries, Gift Box Producers and Retailers';
 const DESC = 'Custom ribbon for food and beverage packaging: food-grade materials, certification, colour transfer and odour risks, MOQ, lead times and pricing for OEM buyers.';
 

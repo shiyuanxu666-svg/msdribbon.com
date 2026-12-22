@@ -10,7 +10,7 @@ const URL = `https://msdribbon.com/blog/${SLUG}`;
 const DATE = '2026-11-16';
 const DATE_ISO = '2026-11-16T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Printing Methods Guide: Screen, Heat Transfer & Digital | MSD Ribbon';
+const TITLE = 'Custom Ribbon Printing Methods Guide: Screen | MSD Ribbon';
 const H1 = 'Custom Ribbon Printing Methods: A Buyer Guide to Screen, Heat Transfer, Digital and Sublimation';
 const DESC = 'Custom ribbon printing methods guide for OEM buyers: screen, heat transfer, digital and sublimation compared on cost, minimums, durability and colour.';
 

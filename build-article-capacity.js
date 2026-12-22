@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-25T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Capacity Allocation & Peak Season Guide | Custom Ribbon Manufacturer | MSD Ribbon';
+const TITLE = 'Custom Ribbon Capacity Allocation & Peak Season | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Capacity Allocation and Peak Season Production Planning: A Buyer Guide to Lead Times, Bookings and Delivery Risk';
 const DESC = 'Custom ribbon capacity allocation guide for OEM buyers: factory capacity, peak season production bookings, multi-SKU scheduling and delivery risk management.';
 

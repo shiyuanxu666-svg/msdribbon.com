@@ -8,7 +8,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-12-03T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon E-commerce Packaging & Fulfilment Guide | MSD Ribbon';
+const TITLE = 'Custom Ribbon E-commerce Packaging & Fulfilment | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon E-commerce Fulfilment: Packaging, Polybag and Carton Requirements for OEM Sellers';
 const DESC = 'Custom ribbon e-commerce packaging guide for OEM sellers: polybag suffocation warnings, FNSKU label placement, carton dimensions and dimensional weight';
 

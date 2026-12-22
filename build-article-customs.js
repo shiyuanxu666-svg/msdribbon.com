@@ -8,7 +8,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-12-04T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon HS Code & Customs Classification Guide | MSD Ribbon';
+const TITLE = 'Custom Ribbon HS Code & Customs Classification | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Customs Classification: HS Codes, Duty and Origin Rules for OEM Buyers';
 const DESC = 'Custom ribbon HS code guide for OEM buyers: classifying satin, grosgrain and organza ribbon, duty rates, origin rules and customs paperwork for importers.';
 

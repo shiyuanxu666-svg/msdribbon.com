@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-24T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Artwork & Prepress Proofing Guide | Custom Ribbon Manufacturer | MSD Ribbon';
+const TITLE = 'Custom Ribbon Artwork & Prepress Proofing Guide | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Artwork and Prepress Proofing: A Buyer Guide to Print-Ready Files, Dielines and Strike-Offs';
 const DESC = 'Custom ribbon artwork and prepress proofing guide for OEM buyers: print-ready files, dielines, repeat length, Pantone colour approval, strike-offs and reorders.';
 

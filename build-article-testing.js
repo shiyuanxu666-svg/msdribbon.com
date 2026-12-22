@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-27T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Compliance Testing Guide | Custom Ribbon Manufacturer | MSD Ribbon';
+const TITLE = 'Custom Ribbon Compliance Testing Guide | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Compliance Testing: How to Specify, Order and Read Lab Test Reports for OEM Buyers';
 const DESC = 'Custom ribbon compliance testing guide for OEM buyers: REACH, CPSIA, ASTM F963, Prop 65, EN 71, writing lab test requests, reading test reports, PO clauses.';
 

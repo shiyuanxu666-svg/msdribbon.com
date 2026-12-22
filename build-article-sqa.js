@@ -8,7 +8,7 @@ const SLUG = 'custom-ribbon-supplier-quality-agreement-guide';
 const URL = `https://msdribbon.com/blog/${SLUG}`;
 const DATE = '2026-11-14';
 const IMG = 'https://msdribbon.com/assets/images/cat-satin-ribbons.jpg';
-const TITLE_FULL = 'Custom Ribbon Supplier Quality Agreement (SQA) Guide for OEM Buyers';
+const TITLE_FULL = 'Custom Ribbon Supplier Quality Agreement (SQA) Guide for OEM';
 const DESC = 'Custom ribbon supplier quality agreement guide for OEM buyers: clauses to cover, defect tolerance, CAPA process, traceability, audit rights and change control.';
 const OG_DESC = 'How to write a custom ribbon supplier quality agreement: specification references, defect tolerance, CAPA, traceability, audit rights and change control.';
 

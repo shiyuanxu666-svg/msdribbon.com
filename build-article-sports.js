@@ -8,7 +8,7 @@ const SLUG = 'custom-ribbon-sportswear-teamwear-activewear-oem-sourcing-guide';
 const DATE = '2026-12-21';
 const DATE_PRETTY = '21 December 2026';
 
-const TITLE = 'Custom Ribbon Manufacturer for Sportswear and Activewear: OEM Sourcing Guide';
+const TITLE = 'Custom Ribbon Manufacturer for Sportswear and Activewear';
 const TITLE_FULL = 'Custom Ribbon Manufacturer for Sportswear, Teamwear and Activewear: An OEM Sourcing Guide for Sports Brands, Football Clubs, Teamwear Suppliers and Activewear Labels';
 const DESC = 'Custom ribbon manufacturer guide for sportswear and teamwear: polyester vs cotton, sublimation printing, elastic trim, MOQ, lead time and cost breakdown.';
 

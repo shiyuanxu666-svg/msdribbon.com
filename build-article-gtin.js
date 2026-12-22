@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-28T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon GTIN & Product Data Guide | Custom Ribbon Manufacturer | MSD Ribbon';
+const TITLE = 'Custom Ribbon GTIN & Product Data Guide | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Product Data and GTIN: A Practical Guide for Online Ribbon Sellers';
 const DESC = 'Custom ribbon product data and GTIN guide: GS1 numbering, ribbon SKU attributes, PIM setup, product images, e-commerce listings and marketplace feeds.';
 

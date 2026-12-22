@@ -11,7 +11,7 @@ const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-17T08:20:00+00:00';
 const DATE_ONLY = '2026-11-17';
 
-const TITLE = 'Custom Ribbon Labelling and Compliance Requirements Guide for OEM Buyers';
+const TITLE = 'Custom Ribbon Labelling and Compliance Requirements Guide';
 const OG_TITLE = 'Custom Ribbon Labelling Requirements: A Compliance Guide for OEM Buyers';
 const DESC = 'Custom ribbon labelling compliance guide for OEM buyers: EU textile fibre labelling, country of origin marking, US FTC rules and retail labelling requirements.';
 

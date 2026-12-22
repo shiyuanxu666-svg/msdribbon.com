@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-21T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Quotation Comparison Guide for OEM Buyers | MSD Ribbon';
+const TITLE = 'Custom Ribbon Quotation Comparison Guide for | MSD Ribbon';
 const OG_TITLE = 'How to Compare Ribbon Supplier Quotations: A Buyer Evaluation Guide';
 const DESC = 'Custom ribbon quotation comparison guide for OEM buyers: normalising supplier quotes, hidden setup costs, tier tables, landed cost, scoring and award terms.';
 

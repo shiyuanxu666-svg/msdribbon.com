@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-22T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Defect Classification & Quality Tolerance Guide | MSD Ribbon';
+const TITLE = 'Custom Ribbon Defect Classification & Quality | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Defect Classification: A Quality Tolerance Guide for OEM Buyers';
 const DESC = 'Custom ribbon defect classification guide for OEM buyers: severity levels, AQL acceptance limits, colour tolerances and purchase order defect schedules.';
 

@@ -10,7 +10,7 @@ const URL = `https://msdribbon.com/blog/${SLUG}`;
 const DATE = '2026-11-15';
 const DATE_ISO = '2026-11-15T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Die-Cutting & Edge Finishing Guide | Ribbon Manufacturer';
+const TITLE = 'Custom Ribbon Die-Cutting & Edge Finishing Guide';
 const H1 = 'Custom Ribbon Die-Cutting and Edge Finishing Guide for OEM Buyers';
 const DESC = 'Custom ribbon die-cutting and edge finishing guide for OEM buyers: cutting methods, tooling costs, edge treatments, tolerances and how to write a spec.'
 

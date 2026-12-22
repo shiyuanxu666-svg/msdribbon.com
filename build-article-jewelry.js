@@ -8,7 +8,7 @@ const SLUG = 'custom-ribbon-jewelry-hair-accessories-oem-sourcing-guide';
 const DATE = '2026-12-22';
 const DATE_PRETTY = '22 December 2026';
 
-const TITLE = 'Custom Ribbon Manufacturer for Jewelry and Hair Accessories: OEM Sourcing Guide';
+const TITLE = 'Custom Ribbon Manufacturer for Jewelry and Hair Accessories';
 const TITLE_FULL = 'Custom Ribbon Manufacturer for Jewelry and Hair Accessories: An OEM Sourcing Guide for Jewelry Brands, Hair Accessory Labels and Premium Packaging Buyers';
 const DESC = 'Custom ribbon manufacturer guide for jewelry and hair accessories: satin, grosgrain, velvet, foil stamping, colour matching, MOQ, lead time and costs.';
 

@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-26T08:20:00+00:00';
 
-const TITLE = 'Recycled and Sustainable Ribbon Sourcing Guide | Custom Ribbon Manufacturer | MSD Ribbon';
+const TITLE = 'Recycled and Sustainable Ribbon Sourcing Guide | MSD Ribbon';
 const OG_TITLE = 'Recycled and Sustainable Custom Ribbon: An OEM Buyer Guide to RPET, GRS Certification, Green Claims and Cost';
 const DESC = 'Sustainable and recycled ribbon sourcing guide for OEM buyers: RPET polyester, GRS chain of custody, recycled content claims, green claims rules and cost.';
 

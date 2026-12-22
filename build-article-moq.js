@@ -9,7 +9,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-23T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon MOQ & Volume Pricing Guide | Custom Ribbon Manufacturer | MSD Ribbon';
+const TITLE = 'Custom Ribbon MOQ & Volume Pricing Guide | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon MOQ and Volume Pricing: A Buyer Guide to Order Tiers and Cost per Unit';
 const DESC = 'Custom ribbon MOQ and volume pricing guide for OEM buyers: order tiers, price break points, negotiation levers, hidden costs and quotation comparison.';
 

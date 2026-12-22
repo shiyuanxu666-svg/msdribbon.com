@@ -8,7 +8,7 @@ const SLUG = 'custom-ribbon-hospitality-hotel-resort-branding-oem-sourcing-guide
 const DATE = '2026-12-20';
 const DATE_PRETTY = '20 December 2026';
 
-const TITLE = 'Custom Ribbon Manufacturer for Hotels and Resorts: OEM Sourcing Guide';
+const TITLE = 'Custom Ribbon Manufacturer for Hotels and Resorts: OEM';
 const TITLE_FULL = 'Custom Ribbon Manufacturer for Hotels, Resorts and Hospitality Brands: An OEM Sourcing Guide for Hotel Groups, Boutique Properties, Spas, Restaurants and Event Venues';
 const DESC = 'Custom ribbon manufacturer guide for hotels and resorts: fabric selection, fire retardancy, UV and poolside standards, MOQ, lead time and cost breakdown.';
 

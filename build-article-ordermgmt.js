@@ -8,7 +8,7 @@ const SITE = 'https://msdribbon.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const DATE = '2026-11-30T08:20:00+00:00';
 
-const TITLE = 'Custom Ribbon Order Management: Communication Protocol | MSD Ribbon';
+const TITLE = 'Custom Ribbon Order Management: Communication | MSD Ribbon';
 const OG_TITLE = 'Custom Ribbon Order Management: A Buyer-Supplier Communication Protocol for Ribbon Manufacturers';
 const DESC = 'Custom ribbon order management guide for OEM buyers: order records, update cadence, change control, shortage handling and supplier escalation for ribbon makers.';
 
